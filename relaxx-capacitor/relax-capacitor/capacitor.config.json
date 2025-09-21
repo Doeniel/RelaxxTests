@@ -1,0 +1,10 @@
+{
+  "appId": "team.chefskiss.relaxx",
+  "appName": "relaxx-capacitor",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false
+    }
+  }
+}
