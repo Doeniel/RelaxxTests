@@ -18,6 +18,7 @@ export default function RootLayout() {
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
         <Stack.Screen name="hello" options={{ title: 'Hello World' }} />
+        <Stack.Screen name="video" options={{ title: 'Video Player' }} />
       </Stack>
       <StatusBar style="auto" />
     </ThemeProvider>
